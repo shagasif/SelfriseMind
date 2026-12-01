@@ -1,0 +1,11 @@
+{
+  "book_title": "العربية للطالبين (المستوی الربع).pdf",
+  "primary_raw_cer_target": 0.12,
+  "pages": [
+    { "page_number": 1, "gold_file": "gold/page_001.txt", "hyp_file": "hyp/page_001.txt" },
+    { "page_number": 9, "gold_file": "gold/page_009.txt", "hyp_file": "hyp/page_009.txt" },
+    { "page_number": 10, "gold_file": "gold/page_010.txt", "hyp_file": "hyp/page_010.txt" },
+    { "page_number": 11, "gold_file": "gold/page_011.txt", "hyp_file": "hyp/page_011.txt" },
+    { "page_number": 15, "gold_file": "gold/page_015.txt", "hyp_file": "hyp/page_015.txt" }
+  ]
+}

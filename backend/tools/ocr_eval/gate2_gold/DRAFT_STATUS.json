@@ -1,0 +1,42 @@
+{
+  "page_1.txt": {
+    "bytes": 0,
+    "status": "EMPTY / PENDING",
+    "verified_ground_truth": false
+  },
+  "page_10.txt": {
+    "bytes": 0,
+    "status": "EMPTY / PENDING",
+    "verified_ground_truth": false
+  },
+  "page_11.txt": {
+    "bytes": 0,
+    "status": "EMPTY / PENDING",
+    "verified_ground_truth": false
+  },
+  "page_15.txt": {
+    "bytes": 1344,
+    "status": "UNVERIFIED DRAFT",
+    "verified_ground_truth": false
+  },
+  "page_150.txt": {
+    "bytes": 1429,
+    "status": "UNVERIFIED DRAFT",
+    "verified_ground_truth": false
+  },
+  "page_27.txt": {
+    "bytes": 1408,
+    "status": "UNVERIFIED DRAFT",
+    "verified_ground_truth": false
+  },
+  "page_66.txt": {
+    "bytes": 1175,
+    "status": "UNVERIFIED DRAFT",
+    "verified_ground_truth": false
+  },
+  "page_9.txt": {
+    "bytes": 0,
+    "status": "EMPTY / PENDING",
+    "verified_ground_truth": false
+  }
+}
